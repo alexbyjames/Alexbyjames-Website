@@ -5,6 +5,7 @@ import VideoBackground from "@/components/VideoBackground";
 import LandingContent from "@/components/LandingContent";
 import HomeLightingWorkLink from "@/components/home/HomeLightingWorkLink";
 import { type SectionId } from "@/lib/featuredSections";
+import { showLightingWork } from "@/lib/siteFlags";
 
 const DEFAULT_SECTION: SectionId = "art";
 
@@ -50,7 +51,7 @@ export default function HomeShell() {
             onProjectChange={handleProjectChange}
           />
         </div>
-        <HomeLightingWorkLink />
+        {showLightingWork ? <HomeLightingWorkLink /> : null}
       </div>
     </>
   );
