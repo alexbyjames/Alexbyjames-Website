@@ -94,7 +94,7 @@ export default function OverlayContent() {
     <div className="relative z-20 text-white p-10 md:p-12">
       <div ref={titleRef}>
         <h1 className="text-6xl md:text-8xl font-semibold leading-tight mb-2">
-          James Alexander Topham
+          Kamboy James
         </h1>
         <p className="text-lg md:text-xl mb-6 text-white/90">
           Cinematographer & Director

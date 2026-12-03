@@ -219,7 +219,7 @@ export default function LandingContent({
           <div>
             <Link href="/" className="block">
               <h1 className="text-xs font-black leading-tight hover:opacity-80 transition-opacity cursor-pointer">
-                James Alexander Topham
+                Kamboy James
               </h1>
             </Link>
           </div>
@@ -362,7 +362,7 @@ export default function LandingContent({
             <div>
               <Link href="/" className="block">
                 <h1 className="text-base font-black leading-tight mb-2 hover:opacity-80 transition-opacity cursor-pointer">
-                  James Alexander Topham
+                  Kamboy James
                 </h1>
               </Link>
             </div>
@@ -516,7 +516,7 @@ export default function LandingContent({
 
         {/* Copyright Footer - Desktop: fixed bottom left */}
         <div className="fixed bottom-6 left-16 text-sm text-white/60 font-bold">
-          BY JAMES TOPHAM · © All Rights Reserved
+          BY KAMBOY JAMES · © All Rights Reserved
         </div>
       </div>
 

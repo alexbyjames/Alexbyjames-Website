@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import HomeShell from "@/components/HomeShell";
 
-const baseTitle = "James Alexander Topham — Cinematographer & Director";
+const baseTitle = "Kamboy James — Cinematographer & Director";
 const baseDescription =
   "London-based cinematographer and director crafting music videos, commercials, and art projects.";
 

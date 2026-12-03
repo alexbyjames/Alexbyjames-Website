@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Anya Hindmarch — James Alexander Topham",
-  description: "Anya Hindmarch cinematography — James Alexander Topham",
+  title: "Anya Hindmarch — Kamboy James",
+  description: "Anya Hindmarch cinematography — Kamboy James",
 };
 
 export default function AnyaHindmarchLayout({

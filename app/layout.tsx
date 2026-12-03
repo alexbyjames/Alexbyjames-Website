@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "James Alexander Topham",
+  title: "Kamboy James",
   description: "Cinematographer and Director",
 };
 

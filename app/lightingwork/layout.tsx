@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Lighting Work — James Alexander Topham",
-  description: "Gaffer and lighting portfolio — James Alexander Topham",
+  title: "Lighting Work — Kamboy James",
+  description: "Gaffer and lighting portfolio — Kamboy James",
 };
 
 export default function LightingWorkLayout({

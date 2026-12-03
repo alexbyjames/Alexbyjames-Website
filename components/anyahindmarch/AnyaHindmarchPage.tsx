@@ -19,7 +19,7 @@ export default function AnyaHindmarchPage() {
 
       <footer className="px-4 pb-10 pt-6 md:px-16 md:pb-16">
         <p className="text-xs font-bold text-white/60 md:text-sm">
-          BY JAMES TOPHAM · © All Rights Reserved
+          BY KAMBOY JAMES · © All Rights Reserved
         </p>
       </footer>
     </div>
